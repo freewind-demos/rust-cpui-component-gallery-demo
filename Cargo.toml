@@ -1,0 +1,7 @@
+[package]
+name = "rust-cpui-component-gallery-demo"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cpui = "0.1.4"
